@@ -25,8 +25,8 @@ I'm a backend and systems engineer in Bengaluru. My favourite way to understand 
 
 | Project | What it is |
 | --- | --- |
-| [**VersionDB**](https://github.com/vimalyad/version-db) | Zero-dependency relational database in Java: slotted pages, ARIES WAL recovery, PostgreSQL-style MVCC, B+Tree, cost-based optimizer. ~12× read throughput vs a lock-based baseline; 424 tests. |
-| [**CRDT-Native Relational Database**](https://github.com/vimalyad/udaan-relational-database) | Embedded SQL engine in Rust where peers write locally and converge through CRDT deltas without a coordinator. |
+| [**PageVaultDB**](https://github.com/vimalyad/pagevault-db) | Zero-dependency relational database in Java: slotted pages, ARIES WAL recovery, PostgreSQL-style MVCC, B+Tree, cost-based optimizer. |
+| [**RowWeave**](https://github.com/vimalyad/rowweave-db) | Embedded SQL engine in Rust where peers write locally and converge through CRDT deltas without a coordinator. |
 | [**Typeahead**](https://github.com/vimalyad/typeahead) | Low-latency autocomplete: trie with precomputed top-K behind a consistent-hash ring; 99.8% cache hits at ~17K req/s (p95 ~20 ms). |
 | [**Distributed Cache**](https://github.com/vimalyad/distributed-cache) | Event-driven cache in Java with consistent hashing, pluggable eviction and request collapsing. |
 | [**Accura**](https://github.com/vimalyad/accura) | Model-agnostic, accuracy-first browser agent that refuses to claim unproven success; 130 tests. |
