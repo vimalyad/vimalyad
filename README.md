@@ -36,6 +36,6 @@ In a [single-needle retrieval experiment](https://github.com/vimalyad/kv-cache-c
 
 ## Public GitHub activity
 
-<a href="https://github.com/vimalyad/github-stats"><img src="https://raw.githubusercontent.com/vimalyad/github-stats/master/stats.svg" alt="Public contributions, current streak, longest streak and repository languages for vimalyad" width="100%"></a>
+<a href="https://github.com/vimalyad/github-stats"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/vimalyad/github-stats/master/stats-static.svg?v=2"><img src="https://raw.githubusercontent.com/vimalyad/github-stats/master/stats.svg?v=2" alt="Public contributions, current streak, longest streak and repository languages for vimalyad" width="100%"></picture></a>
 
 [How the numbers are calculated](https://github.com/vimalyad/github-stats#counting-rules) · [All public repositories](https://github.com/vimalyad?tab=repositories)
