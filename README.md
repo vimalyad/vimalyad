@@ -1,64 +1,41 @@
 <p align="center">
-  <a href="https://vimalyad.github.io/">
-    <img src="assets/banner.svg" alt="Vimal Kumar Yadav: MTS Intern @ ArcFront, Backend & Systems Engineer" width="100%" />
-  </a>
+  <a href="https://vimalyad.github.io/"><img src="assets/banner.svg" alt="Vimal Kumar Yadav · Backend and systems engineer" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://vimalyad.github.io/"><img src="https://img.shields.io/badge/Portfolio-3D%20Grimoire-e8b55a?style=for-the-badge&labelColor=07060b" height="28" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/vimal-kumar-yadav-58a7a5316"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/VimalYad_2907/"><img src="https://img.shields.io/badge/LeetCode-1000%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="28" alt="LeetCode" /></a>
-  <a href="https://www.geeksforgeeks.org/user/vimalyad2907/"><img src="https://img.shields.io/badge/GeeksforGeeks-Institute%20Rank%202-00C853?style=for-the-badge&logo=geeksforgeeks&logoColor=white" height="28" alt="GeeksforGeeks" /></a>
-  <a href="mailto:vimalyadavkr001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>
+  <a href="https://vimalyad.github.io/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://vimalyad.github.io/resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vimal-kumar-yadav-58a7a5316/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/VimalYad_2907/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="mailto:vimalyadavkr001@gmail.com">Email</a>
 </p>
 
-### ✦ About
+I build databases, backend services and tools for AI systems. I like starting with a failure I can reproduce. What survives a database crash? What happens when two disconnected machines edit the same row? How do you know a streamed response actually finished?
 
-I'm a backend and systems engineer in Bengaluru. My favourite way to understand a system is to rebuild it.
+I'm an MTS intern at **ArcFront** in Bengaluru, building training environments for AI agents and tools that verify fixes in a browser. Previously I worked on test automation at **Neeto** and co-founded **Bricks Education**. I study computer science at Scaler School of Technology and BITS Pilani.
 
-- 🔭 **MTS Intern @ ArcFront**: shipping production RL training environments (full-stack clones of real platforms used to train frontier models) and an agentic platform that fixes QA-reported bugs, verifies each fix in a real browser and opens the PR.
-- 🧪 Previously: Playwright regression automation and NeetoCI pipelines at **Neeto (BigBinary)**; co-founder & CTO of **Bricks Education**.
-- 🎓 Computer Science at **Scaler School of Technology** and **BITS Pilani**.
-- 🏆 Rank **158 / 15,000+** teams in the Meta × Hugging Face RL Hackathon.
+## Six projects to explore
 
-### ✦ Grimoires (things I built from scratch)
+| Project | Engineering question | Where to start |
+| :--- | :--- | :--- |
+| **[PageVaultDB](https://github.com/vimalyad/pagevault-db)** · Java | How does a SQL engine restore committed changes after a crash? | Follow the [write-ahead log and recovery passes](https://github.com/vimalyad/pagevault-db/tree/main/src/main/java/com/versiondb/wal). |
+| **[RowWeave](https://github.com/vimalyad/rowweave-db)** · Rust | Can peers edit rows offline and agree on a result without a coordinator? | See how [cell-level merges](https://github.com/vimalyad/rowweave-db/blob/main/crates/crdt/src/merge.rs) resolve competing writes. |
+| **[Vimal Code](https://github.com/vimalyad/vimal-code)** · Java | What if a stream fails after the gateway has already returned HTTP 200? | The [delivery tests](https://github.com/vimalyad/vimal-code/blob/main/src/test/java/dev/vimalcode/GatewayDeliveryTest.java) cover partial responses and disconnects. |
+| **[Typeahead](https://github.com/vimalyad/typeahead)** · Java | How do you serve popular prefixes without repeating the same work on cache misses? | Compare [direct and proxied load tests](https://github.com/vimalyad/typeahead/blob/main/load-test/RESULTS.md) for a trie backed by sharded Redis. |
+| **[Accura](https://github.com/vimalyad/accura)** · TypeScript | How can a browser agent check that a price or URL appeared on the page? | Inspect the [evidence checks](https://github.com/vimalyad/accura/blob/main/packages/verify/src/grounding.ts) and [completion tests](https://github.com/vimalyad/accura/blob/main/packages/agent/tests/done-gate.test.ts). |
+| **[KV Cache Compression](https://github.com/vimalyad/kv-cache-compression)** · Python | When does compressing an attention cache break long-context retrieval? | Read the [paper](https://github.com/vimalyad/kv-cache-compression/blob/main/docs/paper/main.pdf) and inspect the [recorded experiments](https://github.com/vimalyad/kv-cache-compression/tree/main/results). |
 
-| Project | What it is |
-| --- | --- |
-| [**PageVaultDB**](https://github.com/vimalyad/pagevault-db) | Zero-dependency relational database in Java: slotted pages, ARIES WAL recovery, PostgreSQL-style MVCC, B+Tree, cost-based optimizer. |
-| [**RowWeave**](https://github.com/vimalyad/rowweave-db) | Embedded SQL engine in Rust where peers write locally and converge through CRDT deltas without a coordinator. |
-| [**Typeahead**](https://github.com/vimalyad/typeahead) | Low-latency autocomplete: trie with precomputed top-K behind a consistent-hash ring; 99.8% cache hits at ~17K req/s (p95 ~20 ms). |
-| [**Distributed Cache**](https://github.com/vimalyad/distributed-cache) | Event-driven cache in Java with consistent hashing, pluggable eviction and request collapsing. |
-| [**Accura**](https://github.com/vimalyad/accura) | Model-agnostic, accuracy-first browser agent that refuses to claim unproven success; 130 tests. |
-| [**DocBuddy**](https://github.com/vimalyad/doc-buddy) | Full-stack RAG app for grounded conversations with your own documents. |
+## One result worth reproducing
 
-> Every one of these is a floating tome in my [3D portfolio](https://vimalyad.github.io/), and most come with a live, interactive demo of how the system works.
+In a [single-needle retrieval experiment](https://github.com/vimalyad/kv-cache-compression/blob/main/results/needle_Qwen2.5-7B-Instruct_1795635391.json) on Qwen2.5-7B-Instruct, simulated INT4 quantization of the prefill cache recovered the passkey in **0 of 120 trials**. Centering the keys and values before quantization brought that to **120 of 120**. The experiment measures retrieval on this workload. Storage and latency have separate benchmarks.
 
-### ✦ Open source
+## Open source
 
-- [`meilisearch/meilisearch-java#906`](https://github.com/meilisearch/meilisearch-java/pull/906): Meilisearch 1.18 support (queryVector, index renaming). **Merged**
-- [`kornia/kornia#4455`](https://github.com/kornia/kornia/pull/4455): route MPS SVD/svdvals through CPU for large inputs. **Merged**
-- [`helm/helm#32705`](https://github.com/helm/helm/pull/32705) and [`kubernetes-sigs/kind#4275`](https://github.com/kubernetes-sigs/kind/pull/4275): open
+- [Meilisearch Java SDK #906](https://github.com/meilisearch/meilisearch-java/pull/906) · Added support for query vectors and index renaming.
+- [Kornia #4455](https://github.com/kornia/kornia/pull/4455) · Routed large singular-value decompositions through the CPU when running on Apple GPUs.
 
-### ✦ Tools of the trade
+## Public GitHub activity
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,rust,ts,py,cpp,go,spring,nodejs,fastapi,react,nextjs&theme=dark" alt="Languages and frameworks" /><br />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,kafka,docker,kubernetes,githubactions,gcp,linux&theme=dark" alt="Data and infrastructure" />
-</p>
+<a href="https://github.com/vimalyad/github-stats"><img src="https://raw.githubusercontent.com/vimalyad/github-stats/master/stats.svg" alt="Public contributions, current streak, longest streak and repository languages for vimalyad" width="100%"></a>
 
-### ✦ Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/vimalyad/github-stats/master/stats.svg" alt="GitHub statistics" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vimalyad/vimalyad/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vimalyad/vimalyad/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/vimalyad/vimalyad/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<p align="center"><sub>✦ Open the grimoire at <a href="https://vimalyad.github.io/">vimalyad.github.io</a> ✦</sub></p>
+[How the numbers are calculated](https://github.com/vimalyad/github-stats#counting-rules) · [All public repositories](https://github.com/vimalyad?tab=repositories)
